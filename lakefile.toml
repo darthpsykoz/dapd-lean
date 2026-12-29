@@ -1,0 +1,15 @@
+name = "DAPD"
+defaultTargets = ["DAPD"]
+
+[[require]]
+name = "GameTheoryLib"
+git = "https://github.com/hassanmunif/GameTheoryLib"
+rev = "14e5ef2ae340ed3217f4f0ebd57174c91c68904d"
+
+[[lean_lib]]
+name = "DAPD"
+moreLeanArgs = ["-EhasSorry"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
